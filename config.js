@@ -91,7 +91,7 @@ window.CONFIG = {
   botoesVoltar: {
     presentes: { mostrarTexto:false, posicao: {"left":27.471593575279552,"top":83.60000877951023,"width":44.77635782747604,"height":5.613585888236658} },
     dresscode: { mostrarTexto:false, posicao: {"left":30.635788987619808,"top":84.650747965985,"width":39.1373770716853,"height":4.804024132415383} },
-    manual: { mostrarTexto:false, posicao: {"left":30.07698432507987,"top":84.35385794067633,"width":40.038329298123,"height":5.07940908979569} },
+    manual: { mostrarTexto:false, posicao: {"left":30.07698432507987,"top":84.35385794067633,"width":40.038329298123,"height":5.07940908979569} }
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -101,10 +101,10 @@ window.CONFIG = {
   //   width/height: tamanho do botão
     hotspots: {
         confirm: { left:22.293926592452074, top:62.41656458291137, width:15.386590829672524, height:8.139690278193706, shape:"round" },
-        gift: { left:63.34184679512779, top:62.5316332338527, width:14.159725688897764, height:7.909552976311038, shape:"round" },
-        map: { left:63.34184679512779, top:62.5316332338527, width:14.159725688897764, height:7.909552976311038, shape:"round" },
-        dress: { left:32.86262292831469, top:72.36432946446656, width:14.773150459265176, height:8.2547720984004, shape:"round" },
-        manual: { left:53.18212110623003, top:72.59447554585947, width:14.773166059305112, height:8.024626017007492, shape:"round" }
+        gift: { left:63.341846795127786, top:62.76177931524561, width:14.159725688897764, height:7.909552976311038, shape:"round" },
+        map: { left:43.09903217352236, top:62.64670188479404, width:14.159725688897764, height:7.909552976311038, shape:"round" },
+        dress: { left:32.6581532048722, top:72.24924764425988, width:14.773150459265176, height:8.2547720984004, shape:"round" },
+        manual: { left:52.9776357827476, top:72.36432068495633, width:14.773166059305112, height:8.024626017007492, shape:"round" }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
