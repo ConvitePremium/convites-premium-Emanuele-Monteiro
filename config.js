@@ -37,7 +37,7 @@ window.CONFIG = {
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
-  mapa: "",
+  mapa: "https://maps.app.goo.gl/ni3Nc8WBeU4gj5y48",
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
@@ -47,7 +47,7 @@ window.CONFIG = {
   telas: {
     video: true,
     whatsapp: true,
-    localizacao: false,
+    localizacao: true,
     presentes: true,
     dresscode: true,
     manual: true,
@@ -89,9 +89,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":26.244759634584664,"top":90.04420441263451,"width":47.23002570886582,"height":5.843731969629566} },
-    dresscode: { mostrarTexto:false, posicao: {"left":27.1597412889377,"top":88.44821976553966,"width":45.27156237519968,"height":5.149252034014983} },
-    manual: { mostrarTexto:false, posicao: {"left":26.80542194988019,"top":88.72669494371326,"width":45.35462010782748,"height":4.734189967706328} },
+    presentes: { mostrarTexto:false, posicao: {"left":27.471593575279552,"top":83.60000877951023,"width":44.77635782747604,"height":5.613585888236658} },
+    dresscode: { mostrarTexto:false, posicao: {"left":30.635788987619808,"top":84.650747965985,"width":39.1373770716853,"height":4.804024132415383} },
+    manual: { mostrarTexto:false, posicao: {"left":30.07698432507987,"top":84.35385794067633,"width":40.038329298123,"height":5.07940908979569} },
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
@@ -100,11 +100,11 @@ window.CONFIG = {
   //   left/top: canto superior esquerdo do botão
   //   width/height: tamanho do botão
     hotspots: {
-        confirm: { left:24.543124750399357, top:60.23014169163779, width:13.546332118610223, height:7.33417460356341, shape:"round" },
-        map: { left:42.20448532348243, top:60, width:13.955271565495208, height:7.794475545859464, shape:"round" },
-        gift: { left:60.27475414337061, top:60.23014169163779, width:13.546316518570288, height:7.104028522170502, shape:"round" },
-        dress: { left:32.45366788138978, top:69.6025369799556, width:14.364211012380192, height:7.2190971731118365, shape:"round" },
-        manual: { left:50.72843762480032, top:69.60253259020047, width:14.56869633586262, height:7.449252034014983, shape:"round" }
+        confirm: { left:22.293926592452074, top:62.41656458291137, width:15.386590829672524, height:8.139690278193706, shape:"round" },
+        gift: { left:63.34184679512779, top:62.5316332338527, width:14.159725688897764, height:7.909552976311038, shape:"round" },
+        map: { left:63.34184679512779, top:62.5316332338527, width:14.159725688897764, height:7.909552976311038, shape:"round" },
+        dress: { left:32.86262292831469, top:72.36432946446656, width:14.773150459265176, height:8.2547720984004, shape:"round" },
+        manual: { left:53.18212110623003, top:72.59447554585947, width:14.773166059305112, height:8.024626017007492, shape:"round" }
   },
 
   // ----- CONTAGEM REGRESSIVA ---------------------------------------------
